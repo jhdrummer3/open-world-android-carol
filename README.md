@@ -6,6 +6,34 @@ An accessible driving and life game for blind and sighted players.
 Start with $50,000 minimum cash ($50,467.49 after starter grant), your own SkyRunner Prop Plane, a full-size kitchen with a Coffee Pot and Fridge and a Biometric Fingerprint Smart Lock on every home front door, Mall & grocery shopping, Fighting & Combat, and 160 seamless constant stereo soundscapes & realistic effects.
 It is the Android version of [Open World](https://github.com/sona-groop/open-world).
 
+## New in 2.29.4: work at the Vape Shop
+
+- The Vape Shop screen has its own work section: get hired as a Sales Associate or Manager, then work a shift step by step (unlock, check IDs, help customers, ring up sales, restock, count the register).
+
+## New in 2.29.3: Aqua Sona, water filtration
+
+- Aqua Sona is now a water filtration company: Remote Water System Technician, Water Filtration Installer and Water Filtration Service Technician.
+- Work from home (Home Office screen, or Work from home on the Aqua Sona screen): repair customers' systems remotely and help them set up new ones. Or work in person: the van takes you to the customer, or drive to work for the in-person bonus.
+- The pool and spa jobs from 2.29.0 became Water Filtration Service Technician.
+
+## New in 2.29.2: smoother stores and shops
+
+- Running through the stores and shops quickly no longer piles up sounds: at most 12 play at once, and the same sound is not started twice in a row. (The computer version could freeze from this; see its notes.)
+
+## New in 2.29.1: jobs at the Vape Shop and the coffee shops
+
+- The Jobs screen has a new group: Vape Shop and coffee shops.
+- The Vape Shop: Sales Associate and Manager, with an interview about checking IDs and helping customers.
+- A job at every coffee shop: Shift Leader and Barista (Maple Ridge Coffee House), Coffee Roaster (Copper Kettle Roastery), Espresso Barista (Lighthouse Espresso Bar), Tea and Coffee Server (Blue Heron Tea and Coffee), Night Shift Barista (Night Owl Coffee) and Bakery Cafe Baker (Sugar Pine Bakery Cafe).
+- No degree needed. Work your shifts on the Work Day screen.
+
+## New in 2.29.0: Aqua Sona and Sona Cleaning Services
+
+- A new screen next to the Home Office: Aqua Sona and Sona Cleaning Services (Ctrl+U on a keyboard). Aqua Sona cleans pools and hot tubs. Sona Cleaning Services cleans homes and offices.
+- Five cleaning jobs, no degree needed. Getting hired starts a short interview about cleaning safely.
+- Work a cleaning shift: the work van picks you up, and you skim, scrub, sweep and vacuum one step at a time, with real sounds.
+- The cleaning jobs are also on the Jobs screen in their own category, and in the Home Office job search.
+
 ## New in 2.28.2: cook for yourself and your family
 
 - The Kitchen screen now has Cook for Yourself and Your Family, like working in your own kitchen at home. Inside at home, press Who is hungry: you, your spouse or one of your children (one year and older) asks for something.

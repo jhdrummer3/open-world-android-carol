@@ -298,6 +298,70 @@ with sync_playwright() as p:
     check("home button says vape", "Have a vape" in pg.inner_text("#home-actions"), pg.inner_text("#home-actions")[:300])
     go("vape"); key("vape-shelf", "toggle"); js("doSmoke()")
     check("back to cigarettes", js("data.inventory.smokes") == s0 - 1 and not js("vaping()"), status())
+    # 2.29.0: Aqua Sona and Sona Cleaning Services, next to the Home Office (Ctrl+U).
+    js("trip = null; task = null; data.employment.hired = false; refreshAll()")
+    go("cleaning")
+    check("cleaning screen", pg.is_visible("#page-cleaning") and "Aqua Sona and Sona Cleaning Services" in pg.inner_text("#page-cleaning")
+          and js("DAILY_TAB_SCENES.cleaning[0]") == "page_office")
+    check("six jobs", js("EMPLOYMENT_ROLES.filter(r => r.category === 'cleaning').length") == 6
+          and js("JOB_CATEGORIES.some(c => c[0] === 'cleaning')") and "cottage" not in pg.inner_text("#page-cleaning").lower())
+    key("cleaning-list", "shift")
+    check("no cleaning shift before hired", js("task") is None and "first" in status(), status())
+    key("cleaning-list", "hire-aqua_installer"); answer_quiz([True, True, True, True])
+    check("hired by Aqua Sona", js("data.employment.employer") == "Aqua Sona", status())
+    # 2.29.3: Aqua Sona works from home too, with its own steps.
+    js("daily().home_office = true; daily().computer_on = true; daily().commute.place = 'home'; daily().commute.stage = 'inside'; refreshAll()")
+    sh0 = js("data.employment.shifts")
+    key("cleaning-list", "wfh")
+    check("Aqua Sona work from home", pg.is_visible("#page-office") and js("task && task.title") == "Work from home shift"
+          and "Aqua Sona service portal" in js("task.steps[0].prompt"), status())
+    for i in range(6):
+        key("task-office", f"st-{i}")
+    check("Aqua Sona work from home paid", js("data.employment.shifts") == sh0 + 1, status())
+    go("cleaning")
+    check("old pool job becomes water filtration", js("""(() => {
+        const e = { hired: true, role_id: 'aqua_pool_tech' }; const r = CJ_ROLES.find(x => x.id === CJ_OLD_AQUA_IDS[e.role_id]);
+        return r.title; })()""") == "Water Filtration Service Technician")
+    sh = js("data.employment.shifts")
+    key("cleaning-list", "shift")
+    check("cleaning shift starts", js("task && task.page") == "cleaning", status())
+    for i in range(6):
+        key("task-cleaning", f"st-{i}")
+    check("Aqua Sona shift paid", js("data.employment.shifts") == sh + 1 and js("task") is None and "earned" in status(), status())
+    key("cleaning-list", "hire-sona_house_cleaner"); answer_quiz([True, True, True, True])
+    check("hired by Sona Cleaning Services", js("data.employment.employer") == "Sona Cleaning Services", status())
+    key("cleaning-list", "shift")
+    for i in range(7):
+        key("task-cleaning", f"st-{i}")
+    check("Sona Cleaning shift paid", js("data.employment.shifts") == sh + 2, status())
+    # 2.29.4: work at the Vape Shop right on its own screen.
+    js("window._empBefore = JSON.parse(JSON.stringify(data.employment))")
+    go("vape")
+    check("Vape Shop has a work section", "Work at the Vape Shop" in pg.inner_text("#page-vape")
+          and js("SJ_VAPE_ROLES.length") == 2)
+    key("vape-work", "hire-vape_associate"); answer_quiz([True, True, True, True])
+    check("hired at The Vape Shop", js("data.employment.employer") == "The Vape Shop" and "Your job" in pg.inner_text("#vape-work"), status())
+    vs = js("data.employment.shifts")
+    key("vape-work", "shift")
+    check("Vape Shop shift starts", js("task && task.page") == "vape", status())
+    for i in range(7):
+        key("task-vape", f"st-{i}")
+    check("Vape Shop shift paid", js("data.employment.shifts") == vs + 1 and js("task") is None and "earned" in status(), status())
+    js("data.employment = window._empBefore; save(); refreshAll()")
+    go("home"); pg.keyboard.press("Control+u")
+    check("Ctrl+U opens the cleaning screen", pg.is_visible("#page-cleaning"))
+    js("data.life.energy = 100; daily().home_office = false; daily().computer_on = false; daily().wfh_shifts = 0; refreshAll()")   # leave things as later tests expect
+    # 2.29.1: jobs at the Vape Shop and the coffee shops, in their own group on the Jobs screen.
+    grp = js("EMPLOYMENT_ROLES.filter(r => roleCategory(r) === 'coffee_vape').map(r => r.employer)")
+    check("vape and coffee jobs group", js("JOB_CATEGORIES.some(c => c[0] === 'coffee_vape')") and "The Vape Shop" in grp
+          and all(n in grp for n in ["Maple Ridge Coffee House", "Copper Kettle Roastery", "Lighthouse Espresso Bar",
+                                     "Blue Heron Tea and Coffee", "Night Owl Coffee", "Sugar Pine Bakery Cafe"]), str(grp))
+    js("trip = null; task = null; jobCat = 'coffee_vape'; refreshAll()")
+    go("jobs")
+    check("group shows on the Jobs screen", "Vape Shop Sales Associate" in pg.inner_text("#page-jobs"), pg.inner_text("#page-jobs")[:400])
+    key("work-list", "vape_associate"); answer_quiz([True, True, True, True])
+    check("hired at The Vape Shop", js("data.employment.employer") == "The Vape Shop", status())
+    js("jobCat = 'all'; refreshAll()")
     # 2.28.2: Cook for Yourself and Your Family on the Kitchen screen; 2.28.0: Coffee Shops, Flea Markets and Antique Stores.
     cash0 = js("data.money = 5000; data.city_life.pay_with = 'cash'; data.money")
     fam0 = js("JSON.stringify([data.spouse || null, data.children || []])")

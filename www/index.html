@@ -29,6 +29,7 @@
   <button data-page="dealership">Car Dealership</button>
   <button data-page="home">Home</button>
   <button data-page="office">Home Office</button>
+  <button data-page="cleaning">Aqua Sona and Sona Cleaning Services</button>
   <button data-page="kitchen">Kitchen</button>
   <button data-page="gym">Gym</button>
   <button data-page="store">Store</button>
@@ -385,6 +386,11 @@
     <div id="vape-shelf" class="stack" role="group" aria-label="Vape shop shelf"></div>
     <h3>Flavor</h3>
     <div id="vape-flavors" class="stack" role="group" aria-label="Flavors"></div>
+    <h3>Work at the Vape Shop</h3>
+    <p id="vape-work-info"></p>
+    <p id="task-vape-info" aria-live="polite">No task started.</p>
+    <div id="task-vape" class="stack"></div>
+    <div id="vape-work" class="stack" role="group" aria-label="Vape Shop jobs"></div>
   </section>
 
   <section id="page-gas" hidden>
@@ -579,6 +585,15 @@
     <div id="office-list" class="stack"></div>
   </section>
 
+  <section id="page-cleaning" hidden>
+    <h2>Aqua Sona and Sona Cleaning Services</h2>
+    <p id="cleaning-info"></p>
+    <p id="task-cleaning-info" aria-live="polite">No task started.</p>
+    <div id="task-cleaning" class="stack"></div>
+    <h3>Cleaning jobs</h3>
+    <div id="cleaning-list" class="stack" role="group" aria-label="Cleaning jobs"></div>
+  </section>
+
   <!-- Map -->
   <section id="page-map" hidden>
     <h2>Towns and distances</h2>
@@ -634,6 +649,16 @@
   <!-- Help -->
   <section id="page-help" hidden>
     <h2>How to play</h2>
+    <h3>New in 2.29.4: work at the Vape Shop</h3>
+    <p>The Vape Shop screen now has its own work section, Work at the Vape Shop. Get hired as a Vape Shop Sales Associate or Vape Shop Manager after a short interview, then press Work a shift: unlock the door, check IDs, help customers pick a vape and a flavor, ring up the sale, restock and count the register, one step at a time with real sounds.</p>
+    <h3>New in 2.29.3: Aqua Sona, water filtration</h3>
+    <p>Aqua Sona is now a water filtration company, with three jobs: Remote Water System Technician, Water Filtration Installer and Water Filtration Service Technician. Work from home on the Home Office screen, or Work from home on the Aqua Sona screen: answer customers' video calls, repair their systems remotely and help them set up new ones. Or work in person: the van takes you to the customer to install a system, change the filters and test the water, or drive to work for the in-person bonus. If you had the pool or spa job, you are now a Water Filtration Service Technician.</p>
+    <h3>New in 2.29.2: smoother stores and shops</h3>
+    <p>Running through the stores and shops quickly no longer piles up sounds: at most 12 play at once, and the same sound is not started twice in a row.</p>
+    <h3>New in 2.29.1: jobs at the Vape Shop and the coffee shops</h3>
+    <p>The Jobs screen has a new group, Vape Shop and coffee shops. Work at The Vape Shop as a Sales Associate or Manager, or at any coffee shop: Shift Leader and Barista at Maple Ridge Coffee House, Coffee Roaster at Copper Kettle Roastery, Espresso Barista at Lighthouse Espresso Bar, Tea and Coffee Server at Blue Heron Tea and Coffee, Night Shift Barista at Night Owl Coffee and Bakery Cafe Baker at Sugar Pine Bakery Cafe. No degree needed. Pass the interview, then work your shifts on the Work Day screen.</p>
+    <h3>New in 2.29.0: Aqua Sona and Sona Cleaning Services</h3>
+    <p>A new screen next to the Home Office: Aqua Sona and Sona Cleaning Services (Ctrl+U on a keyboard). Aqua Sona cleans pools and hot tubs, and Sona Cleaning Services cleans homes and offices. Choose one of five cleaning jobs to get hired, after a short interview. Then press Work a cleaning shift: the work van picks you up, and you skim, scrub, sweep and vacuum one step at a time, with real sounds. The cleaning jobs are on the Jobs screen and in the Home Office job search too.</p>
     <h3>New in 2.28.2: cook for yourself and your family</h3>
     <p>The Kitchen screen now has Cook for Yourself and Your Family, like working in your own kitchen at home. Inside at home, press Who is hungry: you, your spouse or one of your children asks for something. Press Make it to buy the groceries, cook it one step at a time (tap each step, or press its key), and bring it to the table (H). Careful cooking earns stars, fills you up, and makes your family happier. Buy appliances for more dishes and comforts like a family dining table for happier meals. Children under 13 never get coffee. This replaces the cafe counter from 2.28.0; money spent on cafe decorations was given back.</p>
     <h3>New in 2.28.0: coffee shops, flea markets and antique stores</h3>
@@ -768,6 +793,8 @@
 <script src="market.js"></script>
 <script src="gas.js"></script>
 <script src="vape.js"></script>
+<script src="cleaning.js"></script>
+<script src="shop_jobs.js"></script>
 <script src="cafe.js"></script>
 <script src="greetings_data.js"></script>
 <script src="greetings.js"></script>

@@ -124,15 +124,24 @@ window.Sfx = (() => {
     }
     if (then) lazy[name].push(then);
   }
+  // 2.29.2: at most FX_MAX effects at once (the oldest stops), and the same sound is not started
+  // again within FX_REPEAT_MS, so running through the shops cannot pile up hundreds of sounds.
+  const FX_MAX = 12, FX_REPEAT_MS = 90, fxPlaying = [], fxStarted = {};
   function play(name, pan = 0, vol = 0.75) {
     if (!enabled || !ac()) return false;
     if (name.startsWith("veh_") && !bufs[name]) { need(name, () => play(name, pan, vol)); return true; }
+    const base = name, now = Date.now();
     name = pick(name);
     if (!bufs[name]) return false;
+    if (now - (fxStarted[base] || 0) < FX_REPEAT_MS) return true;
+    fxStarted[base] = now;
+    while (fxPlaying.length >= FX_MAX) { try { fxPlaying.shift().stop(); } catch (e) { /* already finished */ } }
     const s = ctx.createBufferSource(), g = ctx.createGain();
     s.buffer = bufs[name];
     g.gain.value = vol;
     s.connect(g).connect(out(pan));
+    s.onended = () => { const i = fxPlaying.indexOf(s); if (i >= 0) fxPlaying.splice(i, 1); };
+    fxPlaying.push(s);
     s.start();
     return true;
   }
