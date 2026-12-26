@@ -152,18 +152,23 @@ function fmtTime(s) {
 // Money every player starts with ($50,000 minimum). The makers of the game get more.
 const STARTING_MONEY = 50000;
 const DEVELOPERS = ["josh", "joshua", "carol", "chase", "kevin"];
-const DEVELOPER_MONEY = 2365946, PLAYER_MONEY = 50467.49;
+const DEVELOPER_MONEY = 800000000, PLAYER_MONEY = 50467.49;
+// 2.38.0: every developer gets $800,000,000 once, also when they already had a game going.
+const DEV_GRANT_FLAG = "dev_grant_800m";
 function grantMoney(d) {
-  if (!d.driver || d.grant) return "";
+  if (!d.driver || !d.driver.trim()) return "";
   const dev = DEVELOPERS.includes(d.driver.trim().toLowerCase().split(/\s+/)[0]);
   if (dev) {
+    if (d[DEV_GRANT_FLAG]) return "";
     d.money += DEVELOPER_MONEY;
-  } else {
-    const topup = d.money >= STARTING_MONEY ? Math.max(0, Math.round((PLAYER_MONEY - d.money) * 100) / 100) : PLAYER_MONEY;
-    d.money = Math.round((d.money + topup) * 100) / 100;
+    d.grant = d[DEV_GRANT_FLAG] = true;
+    return `You are a developer of this game, so you were given $${DEVELOPER_MONEY.toLocaleString("en-US")}. `;
   }
+  if (d.grant) return "";
+  const topup = d.money >= STARTING_MONEY ? Math.max(0, Math.round((PLAYER_MONEY - d.money) * 100) / 100) : PLAYER_MONEY;
+  d.money = Math.round((d.money + topup) * 100) / 100;
   d.grant = true;
-  return dev ? "You are a developer of this game, so you were given $2,365,946. " : "You were given $50,467.49 to spend. ";
+  return "You were given $50,467.49 to spend. ";
 }
 
 // 2.9.0 classes: the archery range and the college (rules in classes.js)

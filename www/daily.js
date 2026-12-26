@@ -135,7 +135,7 @@ function taskPress(key) {
   return true;
 }
 function refreshTaskBox(page) {
-  for (const p of ["mechanic", "gym", "kitchen", "office", "cleaning", "vape"]) {
+  for (const p of ["mechanic", "gym", "kitchen", "office", "cleaning", "vape", "crafts", "bowling"]) {
     const box = $(`task-${p}`);
     if (!box) continue;
     if (!task || task.page !== p) { syncButtons(box, []); setText(`task-${p}-info`, p === page ? "Done." : "No task started."); continue; }
@@ -255,7 +255,7 @@ function startCommute(easy) {
     data.fuel = Math.max(0, data.fuel - km * truckStats().lpk * 0.1);
     if (snd()) Sfx.play("pass_whoosh");
     say(`You pull out and drive ${km.toFixed(1)} km to ${job.to}.`);
-    setTimeout(() => { sfx("air_brake"); arrive(job, 0, 0); }, 5000);
+    setTimeout(() => { sfx("air_brake"); if (typeof goalsTrack === "function") goalsTrack("trip"); arrive(job, 0, 0); }, 5000);
     return true;
   }
   beginTrip(new Trip(job, truckStats(), data.settings, data.fuel));

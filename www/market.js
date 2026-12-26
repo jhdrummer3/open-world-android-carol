@@ -16,6 +16,12 @@ MK_EVS.forEach(e => {
     TRUCKS.push({ name: e[1], cls: 1, price: e[2], top: e[3], accel: e[4], tank: e[5], lpk: e[6],
                   colour: hexColour(e[7]), about: e[8], sound: "veh_ev_" + e[0], electric: true });
 });
+// 2.33.1: a black 1977 Pontiac Trans Am for everyone, at the very end so saves keep their numbers.
+(typeof RF_LATE_FREE_CARS !== "undefined" ? RF_LATE_FREE_CARS : []).forEach(v => {
+  if (!TRUCKS.some(t => t.name === v[0]))
+    TRUCKS.push({ name: v[0], cls: v[1], price: v[2], top: v[3], accel: v[4], tank: v[5], lpk: v[6],
+                  colour: hexColour(v[7]), about: v[8], sound: RF_FREE_CAR_SOUNDS[v[0]] || "car" });
+});
 const isEvName = n => MK_EVS.some(e => e[1] === n);
 function isElectricNow() {
   if (data.stolen_vehicle) return false;

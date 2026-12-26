@@ -70,6 +70,11 @@ const OW_GREETINGS = {
   "Home sweet home. Shoes off, slippers on.",
   "Honey, I'm home! Even if it's just you and the fridge."
  ],
+ "rooms": [
+  "Welcome to your rooms! The bed is made. Mostly. Okay, not really.",
+  "Ding dong! Oh, that was just me. Nobody is at the door yet.",
+  "Bedrooms, bathrooms and a front door that loves visitors. Make yourself at home, because it is your home."
+ ],
  "office": [
   "Welcome to the home office, where pajama pants are business casual.",
   "Ah, the home office. The commute was great today.",
@@ -105,6 +110,11 @@ const OW_GREETINGS = {
   "Friend zone! The good kind.",
   "Welcome to Friends. Remember, a friend in need is a friend who wants a ride."
  ],
+ "server": [
+  "Welcome to the server room! The computers hum, the players gather, and nobody touches the big red button.",
+  "Host a server or join one. The more the merrier, and the merrier the louder.",
+  "Play together! Your friends are only an address away. Please type it carefully."
+ ],
  "notifications": [
   "Ding! You've got news. Some of it might even be good.",
   "Welcome to your notifications. Brace yourself, the phone has been busy.",
@@ -114,6 +124,31 @@ const OW_GREETINGS = {
   "Daily streak check! Don't break the chain, it's very fragile.",
   "Welcome back! Your streak missed you. It's a clingy little thing.",
   "Another day, another reward. Look at you being consistent!"
+ ],
+ "goals": [
+  "Goals, missions and stories! Today is a great day to be a legend. Or at least to order a pizza.",
+  "Welcome to the goal board. Every achievement comes with a reward and a tiny trophy you cannot see.",
+  "Once upon a time, someone opened the Goals tab. What happens next is up to you."
+ ],
+ "dailygoals": [
+  "Daily goals! Three little jobs, a pile of cash, and absolutely no homework.",
+  "Welcome back, goal getter! Today's list is fresh out of the oven.",
+  "Three goals a day keeps the boredom away. Doctors hate this one trick."
+ ],
+ "mustdo": [
+  "Must Do Today! The everyday things that keep your life running smoothly.",
+  "Here is your everyday list. Same jobs every day, fresh rewards every time.",
+  "Eat, work, move, go out, see a friend. You've got this!"
+ ],
+ "dailymissions": [
+  "Your missions for today, should you choose to accept them. You do. You always do.",
+  "Mission control here. Three new missions, no capes required.",
+  "Daily missions! They all run at once, so just go play and the game keeps score."
+ ],
+ "dailyach": [
+  "Daily achievements! Shiny new trophies, delivered every morning like the newspaper.",
+  "Four badges up for grabs today. Collect them all, then brag a little.",
+  "Achievement hunting season is open. Today only, while supplies last."
  ],
  "pregnancy": [
   "Welcome! Little feet, big news, and lots of naps ahead.",
@@ -134,6 +169,16 @@ const OW_GREETINGS = {
   "Welcome to class! Grab a seat, and try not to sit on the arrows.",
   "Archery and college! Aim high, both literally and academically.",
   "Class is in session. The bullseye and the textbook are both waiting."
+ ],
+ "crafts": [
+  "Welcome to the Craft Center! Glue sticks are free. Glitter is at your own risk.",
+  "Knit, paint, sew or build. Grandma Rose says the first scarf is always a little crooked, and that is perfect.",
+  "Measure twice, cut once, and never trust a cat near the yarn."
+ ],
+ "bowling": [
+  "Welcome to the Bowling Alley! Shoes are size whatever-you-are, and they smell like victory.",
+  "Strike! Oh wait, that was the lane next to you. Your turn!",
+  "Grab a ball, grab a slushie, and try not to bowl in the gutter. Or do, the gutter needs friends too."
  ],
  "journal": [
   "Dear diary, today someone very cool opened me.",
@@ -246,4 +291,4 @@ const OW_GREETINGS = {
   "Welcome to help. Even the best drivers read the manual sometimes."
  ]
 };
-const OW_GREETINGS_RECORDED = {"drive": [false, false, false], "jobs": [false, false, false], "workday": [false, false, false], "garage": [false, false, false], "dealership": [false, false, false], "market": [false, false, false], "gas": [false, false, false], "cleaning": [false, false, false], "vape": [false, false, false], "coffee": [false, false, false], "fleamarket": [false, false, false], "mechanic": [false, false, false], "delivery": [false, false, false], "home": [false, false, false], "office": [false, false, false], "kitchen": [false, false, false], "gym": [false, false, false], "store": [false, false, false], "mall": [false, false, false], "combat": [false, false, false], "friends": [false, false, false], "notifications": [false, false, false], "streak": [false, false, false], "pregnancy": [false, false, false], "build": [false, false, false], "pets": [false, false, false], "classes": [false, false, false], "journal": [false, false, false], "lifepulse": [false, false, false], "family": [false, false, false], "children": [false, false, false], "daycare": [false, false, false], "playground": [false, false, false], "church": [false, false, false], "town": [false, false, false], "blindschool": [false, false, false], "restaurants": [false, false, false], "travel": [false, false, false], "fun": [false, false, false], "library": [false, false, false], "marina": [false, false, false], "arcade": [false, false, false], "jail": [false, false, false], "court": [false, false, false], "bank": [false, false, false], "map": [false, false, false], "stats": [false, false, false], "settings": [false, false, false], "help": [false, false, false]};
+const OW_GREETINGS_RECORDED = {"drive": [false, false, false], "jobs": [false, false, false], "workday": [false, false, false], "garage": [false, false, false], "dealership": [false, false, false], "market": [false, false, false], "gas": [false, false, false], "cleaning": [false, false, false], "vape": [false, false, false], "coffee": [false, false, false], "fleamarket": [false, false, false], "mechanic": [false, false, false], "delivery": [false, false, false], "home": [false, false, false], "rooms": [false, false, false], "office": [false, false, false], "kitchen": [false, false, false], "gym": [false, false, false], "store": [false, false, false], "mall": [false, false, false], "combat": [false, false, false], "friends": [false, false, false], "server": [false, false, false], "notifications": [false, false, false], "streak": [false, false, false], "goals": [false, false, false], "dailygoals": [false, false, false], "mustdo": [false, false, false], "dailymissions": [false, false, false], "dailyach": [false, false, false], "pregnancy": [false, false, false], "build": [false, false, false], "pets": [false, false, false], "classes": [false, false, false], "crafts": [false, false, false], "bowling": [false, false, false], "journal": [false, false, false], "lifepulse": [false, false, false], "family": [false, false, false], "children": [false, false, false], "daycare": [false, false, false], "playground": [false, false, false], "church": [false, false, false], "town": [false, false, false], "blindschool": [false, false, false], "restaurants": [false, false, false], "travel": [false, false, false], "fun": [false, false, false], "library": [false, false, false], "marina": [false, false, false], "arcade": [false, false, false], "jail": [false, false, false], "court": [false, false, false], "bank": [false, false, false], "map": [false, false, false], "stats": [false, false, false], "settings": [false, false, false], "help": [false, false, false]};

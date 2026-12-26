@@ -6,6 +6,68 @@ An accessible driving and life game for blind and sighted players.
 Start with $50,000 minimum cash ($50,467.49 after starter grant), your own SkyRunner Prop Plane, a full-size kitchen with a Coffee Pot and Fridge and a Biometric Fingerprint Smart Lock on every home front door, Mall & grocery shopping, Fighting & Combat, and 160 seamless constant stereo soundscapes & realistic effects.
 It is the Android version of [Open World](https://github.com/sona-groop/open-world).
 
+## New in 2.38.0: Must Do Today, and $800,000,000 for developers
+
+- New Must Do Today screen (Ctrl+Shift+D on the computer). It lists the everyday things you must do each day, the same six every day: collect your Daily Streak reward, eat a meal, go to work, get some exercise, get out of the house and spend time with someone.
+- Each one pays $3,000, and doing all six pays a $15,000 bonus. Your Must Do streak counts the days in a row you did everything.
+- Hear what is left says what you still have to do today.
+- Every developer of the game gets $800,000,000, once, also when they already had a game going.
+
+## New in 2.37.0: the Bowling Alley
+
+- New Bowling Alley screen. Bowl ten frames with real ten-pin scoring, by yourself or against a friend or one of the regulars.
+- Choose where to aim, 1 to 6 (4 is the pocket, the best spot for strikes), and roll soft, medium or hard. After your first ball the game tells you which pins are still standing and where to aim for the spare.
+- You hear the ball roll and the pins crash, from a real bowling alley recording, and the crowd cheers your strikes and spares.
+- Buy your own shoes and ball at the pro shop. Also at the alley: pinball, laser tag (listen for the other team and fire that way), karaoke and a snack bar.
+- Fixed: some newer sounds, such as the doorbell, the delivery drone and the craft sounds, stayed silent on the phone. They now load the first time they are needed.
+
+## New in 2.36.0: Daily Goals, Daily Missions and Daily Achievements
+
+- Daily Goals tab (Ctrl+Shift+G on the computer): today's three goals, your goal streak (days in a row with every goal done) and the last 7 days.
+- Daily Missions tab (Ctrl+Shift+M): three new missions every day, such as Gig Hustle, Healthy Day or Dinner Guest. They all run at once, so there is nothing to start: just play. Finish all three in one day for a $25,000 bonus.
+- Daily Achievements tab (Ctrl+Shift+A): four new achievements to earn every day, such as Gym Hero, Master Chef or Jack of All Trades. Earn all four in one day for a $15,000 bonus.
+- Everything starts over at midnight. The phone gets the same goals, missions and achievements as the computer on the same day.
+- Fixed: the first thing you did after midnight did not count for that day's goals.
+
+## New in 2.35.1: missions fixed
+
+- Road Warrior: the Quick drive now counts as a drive. Before, only the full drive counted.
+- Social Butterfly: every new friend now counts, also friends who accept your request and friends you add yourself. Before, only requests you accepted counted, so the mission could get stuck.
+- Healthy Life on the phone: a cooking class or a dish now counts once, not twice.
+
+## New in 2.35.0: cooking classes in the Kitchen
+
+- The Kitchen tab (Alt+X on the computer) has cooking classes: Baking with Chef Marie, Italian Cooking with Chef Marco, Grilling and Barbecue with Pitmaster Earl, Mexican Cooking with Chef Lupe and Asian Cooking with Chef Lin.
+- Each cuisine has three classes, Beginner, Intermediate and Advanced, cooked along one step at a time with real kitchen sounds.
+- Every class you pass adds a dish you can cook any time, such as chocolate chip cookies, homemade pizza or smoked ribs. Buy the ingredients, cook it step by step, eat a plate, and the leftovers go in your fridge.
+
+## New in 2.34.1: crocheting and four more crafts
+
+- Crocheting is now its own craft at the Craft Center, taught by Aunt Lucy: crocheted coasters, a crocheted teddy bear and a granny-square blanket.
+- Knitting with Grandma Rose now ends with a cozy knitted sweater.
+- Four more crafts: embroidery and cross-stitch, macrame, scrapbooking and card making, and origami. Fifteen crafts in all.
+
+## New in 2.34.0: the Craft Center
+
+- New Craft Center (Ctrl+I on the computer): learn ten crafts, knitting and crochet, woodworking, pottery, painting, jewelry making, sewing, candle making, leatherworking, soap making and quilting, each with its own teacher.
+- Every craft has three classes, Beginner, Intermediate and Advanced, done one step at a time with real sounds.
+- Every class you pass lets you make a new project, such as a birdhouse, a glazed mug or a silver ring. Buy the materials, make it step by step, and it goes on your craft shelf. Sell everything on your shelf at the craft fair.
+- Crafts count for daily goals, a new mission (The Maker) and two new achievements (Crafty and Artisan).
+- New sounds, real recordings from BigSoundBank (CC0), uncompressed 24-bit 48 kHz: a sewing machine, scissors, a match, sanding and an anvil.
+
+## New in 2.33.1: a black Pontiac Trans Am
+
+- Everyone now owns a black 1977 Pontiac Firebird Trans Am with gold pinstripes, a gold firebird on the hood, T-tops and a 6.6 litre V8. It is in your Garage; choose it to drive it. It has its own real engine sound.
+
+## New in 2.33.0: goals, missions, stories, Sona AI food delivery, rooms and visitors
+
+- New tab Goals, Missions and Story (Ctrl+D on the computer): three daily goals every day with rewards, missions with several parts, an achievement board with 26 achievements, and story lines. Follow a built-in story (New in Town, Food Empire, Fresh Start), where some chapters let you choose what happens next, or write your own story chapter by chapter and play it.
+- Sona AI food delivery on the Food Delivery tab: type what you feel like eating, pick a budget, and Sona AI picks the meal and says why. A self-driving robot car or a delivery drone brings it. It can also order by itself when you get very hungry.
+- Food comes to your front door. While it is on the way you hear each step (order accepted, cooking, picked up, almost there). Then the doorbell rings; answer the door (Ctrl+R on the computer) and you are told your order was successful, and you get your food. Away from home, the driver finds you.
+- Every home has bedrooms and bathrooms, more in bigger homes, and the grandest homes have a dining room, home theater or game room. New tab Rooms, Front Door and Visitors (Ctrl+R): walk into any room and nap, shower, brush your teeth and more.
+- Invite a friend over and hear each step until they knock. Answer the door, then chat, watch TV, share a snack, play a board game, listen to music or give a tour of your home. Now and then a friend drops by on their own.
+- New sounds, uncompressed 24-bit 48 kHz from BigSoundBank (CC0): a delivery drone, a doorbell and a door knock.
+
 ## New in 2.29.4: work at the Vape Shop
 
 - The Vape Shop screen has its own work section: get hired as a Sales Associate or Manager, then work a shift step by step (unlock, check IDs, help customers, ring up sales, restock, count the register).

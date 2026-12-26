@@ -364,3 +364,19 @@ of the original recordings (since 2.27.1; the computer game plays 24-bit sounds 
 - `vape_hit`: the coil sizzle while you pull is #1486 Air leak (filtered high), with the soft crackle of
   #2132 Cigarette 1, then the long exhale of #1405 Sigh by the mouth.
 - `page_vape` (a 30 second seamless loop): #2561 Coffee shop at the Capucins, with three people taking vape hits.
+## 2.33.0: Sona AI delivery drone, doorbell and door knock
+
+Real recordings from BigSoundBank.com by Joseph Sardin (CC0 1.0), uncompressed 48000 Hz 24-bit stereo WAV:
+- `ai_drone`: the first 9 seconds of #3545 Drone 1, faded in and out.
+- `door_bell`: #2365 Doorbell 6, silence trimmed.
+- `door_knock`: #0374 Knock on a light door, the first 3.2 seconds.
+
+## 2.33.1: the black 1977 Pontiac Trans Am
+
+- `veh_transam` (start and drive, 7 seconds) and `veh_transam_loop` (a 2 second seamless engine loop): "Pontiac Trans Am - engine and exhaust sound (YouTube 2tXFxsuuEW4)" by Clifton Slay (YouTube), from Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). The Commons copy is Opus; these are uncompressed 44100 Hz 16-bit mono WAV, the format the engine player uses.
+
+## 2.34.0: the Craft Center
+
+Real recordings from BigSoundBank.com by Joseph Sardin (CC0 1.0), uncompressed 48000 Hz 24-bit stereo WAV:
+- `craft_sew`: #1115 Sewing machine, slow speed. `craft_scissors`: #0008 Scissors.
+- `craft_match`: #1271 Match 2. `craft_sand`: #1119 Grinder, sanding. `craft_anvil`: #3589 Anvil 1.
